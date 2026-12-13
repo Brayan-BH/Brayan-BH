@@ -5,6 +5,7 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=3E9DB0&center=true&vCenter=true&width=620&lines=Desarrollador+Fullstack;Go+%C2%B7+PostgreSQL+%C2%B7+React+%C2%B7+Next.js;APIs%2C+bases+de+datos+e+interfaces+completas" alt="Desarrollador Fullstack" />
 
 <a href="https://www.linkedin.com/in/brayan-lei-basurto-huam%C3%A0n-270b87259/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://my-portfolio-brayan.netlify.app/"><img src="https://img.shields.io/badge/Portafolio-3E6F7C?style=for-the-badge&logo=netlify&logoColor=white" alt="Portafolio" /></a>
 <a href="https://github.com/Brayan-BH?tab=repositories"><img src="https://img.shields.io/badge/Repositorios-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositorios" /></a>
 
 </div>
