@@ -43,15 +43,4 @@ Soy desarrollador Fullstack de Perú. Construyo productos completos, desde la ba
 | [Flutter_Capital_Tours](https://github.com/Brayan-BH/Flutter_Capital_Tours) | Flutter · Dart | App móvil CapiTours |
 | [portfolio-dev](https://github.com/Brayan-BH/portfolio-dev) | Astro · Tailwind CSS | Portafolio personal |
 
-## 📊 Estadísticas
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Brayan-BH&show_icons=true&theme=tokyonight&hide_border=true&locale=es" alt="Estadísticas de GitHub" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Brayan-BH&layout=compact&theme=tokyonight&hide_border=true&locale=es" alt="Lenguajes más usados" />
-
-<img src="https://streak-stats.demolab.com?user=Brayan-BH&theme=tokyonight&hide_border=true&locale=es" alt="Racha de contribuciones" />
-
-</div>
-
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:3e6f7c,100:2b5360&height=100&section=footer" alt="" />
